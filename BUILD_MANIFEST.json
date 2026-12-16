@@ -1,0 +1,11 @@
+{
+  "node": "ai-kre8tive-stargate-qp9p",
+  "repo": "FacePrintPay/ai-kre8tive-stargate-qp9p",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/ai-kre8tive-stargate-qp9p_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 14,
+  "ts": "2026-12-16T12:58:17Z"
+}
